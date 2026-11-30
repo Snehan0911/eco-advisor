@@ -2,7 +2,7 @@
 
 > **An intelligent AI-powered assistant that helps users make smarter, greener, and more sustainable lifestyle decisions. 🌍♻️**
 
-## 📌 Overview
+## 📌 Overview  
 
 **Eco-Advisor** is an AI-powered sustainability recommendation system designed to help individuals understand their environmental impact and adopt more eco-friendly habits.
 
